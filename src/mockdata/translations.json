@@ -1,0 +1,24 @@
+{
+  "mockTranslations": {
+    "hello": "Hello",
+    "how are you": "How are you",
+    "thank you": "Thank you",
+    "goodbye": "Goodbye",
+    "yes": "Yes",
+    "no": "No",
+    "please": "Please",
+    "sorry": "Sorry",
+    "good morning": "Good morning",
+    "good night": "Good night",
+    "what is your name": "What is your name",
+    "nice to meet you": "Nice to meet you",
+    "where are you from": "Where are you from",
+    "i love you": "I love you",
+    "how much": "How much",
+    "where is": "Where is",
+    "what time": "What time",
+    "help me": "Help me",
+    "excuse me": "Excuse me"
+  }
+}
+
